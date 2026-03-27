@@ -1,12 +1,6 @@
-import type { Metadata } from "next";
-import DashboardPageClient from "./DashboardPageClient";
+import { redirect } from 'next/navigation'
 
-export const metadata: Metadata = {
-  title: "Dashboard - Invoicr",
-  description:
-    "Access your Invoicr dashboard to manage invoices, clients, and analytics.",
-};
-
-export default function DashboardPage() {
-  return <DashboardPageClient />;
+export default async function DashboardPage() {
+	redirect('/dashboard/invoices')
+	return <div>Redirecting</div>
 }
